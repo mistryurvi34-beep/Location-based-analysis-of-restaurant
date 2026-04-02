@@ -1,0 +1,2 @@
+City with most restaurants: New Delhi
+City with highest avg rating: Inner City
